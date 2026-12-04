@@ -1,78 +1,60 @@
-# ClipKnife — AI Media Management and Search for Windows
+# ClipKnife (素刀) — local media management and AI shot search for Windows
 
-**English** | [简体中文](./README-zh.md)
+**English** · [简体中文](./README-zh.md)
 
-> Find the shot you remember. Put your media back to work.
+**ClipKnife is a Windows desktop app for finding images, video shots and spoken passages in your own media.** Describe a shot, supply a reference image or search an interview transcript. A video result takes you back to the source file with the shot’s start and end timecodes. Your footage stays in its original folders.
 
-**ClipKnife (素刀) is a Windows desktop app for local media asset management and AI-powered search.** It helps creators organize images, videos and audio across folders and drives, find images and video shots using natural-language descriptions or a reference image, and locate spoken content after transcription.
+This is the public documentation repository for the closed-source desktop app. Get the installer for your region from the official site. [International download](https://clipknife.net/download/) · [中国大陆下载](https://clipknife.cn/download/) · [User manual](https://clipknife.net/manual/) · [Release notes](https://clipknife.net/changelog/)
 
-For video editors, content creators and anyone with a growing media collection, ClipKnife makes existing material easier to find, review and reuse in the next project.
+## What can I search for?
 
-[Official website — International](https://clipknife.net/) · [Official website — China](https://clipknife.cn/)
+| What you remember | What to do | What to review |
+| --- | --- | --- |
+| A barista pouring milk into a cup | Enter a description in visual search | Matching photos and timecoded shots, even when the camera used numbered filenames |
+| The composition of a shot | Search with a still or reference image | Visually similar pictures and shots in the indexed folders |
+| Someone saying “we opened in March” | Enable transcription for video, wait for indexing, then search for the phrase | The matching passage in the interview, with enough context to check the quote |
 
-## What problems does ClipKnife solve?
+## From a drive to the timeline
 
-| The problem | How ClipKnife helps |
-| --- | --- |
-| You remember the scene, but not the filename. | Describe what you remember to search for relevant images and video shots in your own library. |
-| Media is scattered across folders and drives. | Bring images, videos and audio into one searchable library without reorganizing every folder by hand. |
-| Reviewing long videos takes too much time. | Browse video shots, preview relevant moments and export selected clips for further editing. |
-| You remember something that was said in a recording. | Search transcribed speech to locate relevant sections of audio or video. Enable transcription and let it finish first. |
-| You have a visual reference but need matching material. | Use image similarity search to discover visually related images and video shots in your library. |
-| Useful material gets forgotten after a project ends. | Organize assets and shots into groups, making them easier to revisit and reuse. |
+1. Add a folder on your PC, an external drive or a NAS share your Windows account can read. ClipKnife indexes files in place. Keep the drive accessible to preview or edit the originals.
+2. Start with one shoot. Let the visual index finish. Audio and video transcription have separate switches, both off by default. Enable the one you need for dialogue search.
+3. Preview a match at its timecode, check both ends and collect the shot in a group. You can export a clip or send one selected shot and its source range to an open editor timeline.
 
-## Who is ClipKnife for?
-
-- **Video editors and filmmakers** looking for B-roll, reference shots and reusable footage.
-- **Short-form video creators** working with a growing collection of clips and recordings.
-- **Marketing and e-commerce creators** organizing product photos, campaign footage and visual references.
-- **Photographers and independent creators** who want to find material by its content as well as its filename.
-
-## From a media collection to your next edit
-
-1. **Add your media.** Choose folders or drives containing your images, videos and audio.
-2. **Let the library prepare.** Wait until the media is ready to search. Enable transcription if you want to search spoken content.
-3. **Describe it or use a reference image.** Find relevant pictures, video shots or transcribed passages.
-4. **Review and reuse.** Preview the original media, collect useful results into groups and export selected video clips for your editing workflow.
-
-### Search by what you remember
-
-Instead of guessing a filename, try a description such as:
-
-- “Sunset over the sea, with waves against the rocks.”
-- “A close-up of a red product package.”
-- “Sunlight coming through trees onto a path.”
-
-These are examples of how to describe a scene. Results depend on the material available in your library and its search readiness; review matches before using them.
+Jianying requires its companion draft service and an open draft. Premiere Pro requires the ClipKnife Connect (素刀连接) panel and an active sequence. The documented Jianying builds are 5.9.0.11632 and 11.6.0.14552. The Premiere integration requires Windows Premiere Pro 26.0 or later and plugin 0.2.0 or later. Version 26.0.0 is the tested Premiere build. [Editor setup](https://clipknife.net/scenes/send-shots-to-editors/)
 
 ## Frequently asked questions
 
-### Can ClipKnife search local videos by their visual content?
+### How does ClipKnife handle a large library?
 
-Yes. ClipKnife lets you describe a scene or use a reference image to find relevant video shots in a prepared local library. You can preview the matching moments to decide whether they fit your project. AI search can miss details or return imperfect matches.
+The first scan and index take time and need space for thumbnails, model files and indexes. Add one folder first and check its tasks before indexing a whole drive. Visual search works from sampled frames. A brief detail can fall between samples, and a similar-looking shot can be a false match. [Shot search guide](https://clipknife.net/scenes/search-video-content/)
 
-### Can ClipKnife find words spoken in audio or video?
+### Can I find an exact quote in an interview?
 
-Yes. After you enable the relevant transcription option and processing finishes, you can search the transcribed speech and locate associated time ranges. This is useful when revisiting interviews, narration and other spoken recordings.
+Search the locally indexed transcript and play the source at the returned time. Noise, accents or overlapping speakers can change the recognized words. For existing recordings, run the missing-transcript task after enabling the appropriate switch. [Dialogue search guide](https://clipknife.net/scenes/search-video-dialogue/)
 
-### Is ClipKnife a video editor?
+### Does ClipKnife upload the footage?
 
-ClipKnife focuses on finding, organizing, previewing and reusing media. It supports the preparation stage of an editing workflow; use your video editor to assemble, finish and export the final video.
+Local indexing, shot detection, search and transcription keep original media on your machine. Online activation, license checks, updates and component downloads use the internet. If enabled, an external vision service receives selected images or sampled frames. LAN sharing can send queries, previews and requested files between paired devices. [Privacy and connectivity](https://clipknife.net/privacy/en/)
 
-### Does ClipKnife upload my media?
+### What else can I do with a selected shot?
 
-Core local library preparation, search, video shot processing and transcription do not upload original media to ClipKnife's online service. Optional external AI services may receive selected content, and optional local-network sharing transfers media between authorized devices. Activation, license checks, updates and other online product services require a network connection. See the official documentation for the data scope of each feature.
+Group it for a project, export the selected range or send it to a compatible editor for the final cut. Optional creative tools include video analysis and highlights, text to speech, video enhancement and batch shot splitting. Their component and hardware requirements vary. [User manual](https://clipknife.net/manual/) · [Hardware requirements](https://clipknife.net/faq/#what-hardware-does-local-ai-require)
 
-### Which operating systems does ClipKnife support?
+## Pricing
 
-ClipKnife is available for Windows x64. Check the official website for current system requirements, regional availability and optional feature requirements.
+As of December 4, 2026, the **international license is USD 20.00**. The **mainland China license is CNY 49 on promotion** (regular price CNY 99). Both are one-time purchases. Each device can claim one free 7-day online trial per region. Orders and licenses are region-specific. Check the relevant store before buying. [International pricing](https://clipknife.net/purchase/) · [中国大陆价格](https://clipknife.cn/purchase/)
 
-## Learn more about ClipKnife
+Requires **64-bit Windows 10 22H2 or Windows 11 and at least 16 GB of RAM**. ClipKnife is available for Windows only. Allow additional disk space for indexes and models. [Windows requirements](https://clipknife.net/#download)
 
-- [International website](https://clipknife.net/) — product information and regional download availability.
-- [China website](https://clipknife.cn/) — product information and regional download availability.
-- [User guide](https://clipknife.net/manual/) — getting started and everyday workflows.
-- [Product FAQ](https://clipknife.net/faq/) — compatibility, features and common questions.
-- [Release notes](https://clipknife.net/changelog/) — changes in released versions.
+## How ClipKnife compares
 
-This repository is a public introduction to ClipKnife and the creative workflows it supports.
+Checked December 4, 2026. “Unspecified” means the linked documentation does not describe that particular workflow. Plan prices and features can change.
+
+| Tool and platform | Finding a shot inside a video | Finding dialogue | File handling | Pricing model | Sources |
+| --- | --- | --- | --- | --- | --- |
+| ClipKnife · Windows | Text or reference image returns shots with start and end timecodes | Search locally transcribed speech | Indexes original paths | One-time regional license | [Shot search](https://clipknife.net/scenes/search-video-content/) · [Pricing](https://clipknife.net/purchase/) |
+| Eagle · Windows / macOS | Video preview and image similarity search. Shot-level retrieval is unspecified. | Unspecified | Copies imports into an Eagle library by default | One-time license | [Product](https://cn.eagle.cool/) · [Import behavior](https://cn.eagle.cool/support/article/how-to-import-files-into-eagle-without-copying-the-original-files) |
+| Billfish · Windows / macOS | Image content and similarity search. Shot-level retrieval is unspecified. | Unspecified | Copy, move or index files in place | Free personal option | [Product](https://www.billfish.cn/) · [Import methods (Chinese)](https://clipknife.cn/compare/billfish/) |
+| VideoButler (影库管家) · Windows | Semantic library search. Shot boundaries are unspecified. | Matches attached subtitles and jumps to the line | Scans existing media folders | CNY 99 one-time | [Manual](http://www.fire-tu.com/help.html) |
+| Feiniu Seek (飞牛素材库) · fnOS / NAS | On-device AI locates a video frame and its time | Unspecified | Manages project folders on the NAS | Free personal tier. Team tier with visual search is currently CNY 299/year. | [Product](https://fnnas.cn/seek) · [Plans](https://fnnas.cn/seek-price) |
+| ShotAI · Windows / macOS | Searches shots after AI analysis | Finds related spoken material. Review the source for the exact words. | Keeps originals locally and processes derived data in the cloud | Indexing per minute and search per query. The monthly Agent plan is currently free on promotion. | [Pricing](https://www.shotai.io/en#pricing) · [Search workflow](https://www.shotai.io/en/docs/ai-assistant) |
